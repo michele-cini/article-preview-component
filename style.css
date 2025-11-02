@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+:root {
+  --very-dark-grayish-blue: hsl(217, 19%, 35%);
+  --desaturated-dark-blue: hsl(214, 17%, 51%);
+  --grayish-blue: hsl(212, 23%, 69%);
+  --light-grayish-blue: hsl(210, 46%, 95%);
+
+  --main-width-mobile: calc(10rem + 45vw);
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--light-grayish-blue);
+  font-family: "Manrope", serif;
+}
+
+main {
+  width: var(--main-width-mobile);
+  container-type: inline-size;
+}
+
+article {
+  border-radius: 0.5em;
+  overflow: hidden;
+  background-color: white;
+  font-size: 4.1cqi;
+}
+
+article img {
+    width: 100%;
+    height: calc(var(--main-width-mobile) * 0.62);
+    object-fit: cover;
+    object-position: center 25%;
+}
+
+section {
+    padding: 2.5em;
+    padding-bottom: 0;
+}
+
+h2 {
+    font-size: 1.2em;
+    margin-bottom: 0.75em;
+}
