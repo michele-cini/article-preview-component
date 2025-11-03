@@ -27,7 +27,7 @@ main {
 }
 
 article {
-  border-radius: 0.5em;
+  border-radius: 1em;
   overflow: hidden;
   background-color: white;
   font-size: 4.1cqi;
@@ -45,7 +45,7 @@ article img {
 
 .content-wrapper {
   padding: 2.5em;
-  padding-bottom: 0;
+  padding-bottom: 1.5em;
 }
 
 h2 {
@@ -54,10 +54,12 @@ h2 {
 }
 
 .links {
-  margin-top: 2em;
-  margin-bottom: 1.5em;
+  /* margin-top: 2em;
+  margin-bottom: 1.5em; */
+  padding: 1.5em 2em;
   display: flex;
   align-items: center;
+  position: relative;
 }
 
 .links p {
@@ -82,6 +84,60 @@ h2 {
   background-color: var(--light-grayish-blue);
   border: none;
   border-radius: 50%;
+  position: absolute;
+  right: 9%;
+}
+
+.links.sharing {
+    background-color: var(--very-dark-grayish-blue);
+}
+
+.links.sharing > :not(.share) {
+    display: none;
+}
+
+.links.sharing::before {
+    content: none;
+}
+
+p.alt {
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    margin-left: 0.75em;
+    margin-right: 1.5em;
+    color: var(--grayish-blue);
+    font-weight: 500;
+}
+
+.links .alt {
+    display: none;
+}
+
+.links.sharing .alt {
+    display: block;
+}
+
+.links.sharing div.alt {
+    display: flex;
+    gap: 1.25em;
+}
+
+div.alt a {
+    display: block;
+    width: 1.5em;
+    height: 1.5em;
+}
+
+div.alt .facebook {
+    background: url(images/icon-facebook.svg) no-repeat center/contain;
+}
+
+div.alt .x {
+    background: url(images/icon-twitter.svg) no-repeat center/contain;
+}
+
+div.alt .pinterest {
+    background: url(images/icon-pinterest.svg) no-repeat center/contain;
 }
 
 .gray {
@@ -107,10 +163,6 @@ h2 {
     flex: 1 1 0;
     height: auto;
     object-position: left;
-
-    /* height: calc(var(--main-width-mobile) * 0.62);
-    object-fit: cover;
-    object-position: center 25%; */
   }
 
   article section {
@@ -126,8 +178,8 @@ h2 {
   }
 
   .links {
-    margin-top: 1em;
-    margin-bottom: 1.5em;
+    padding-top: 1em;
+    padding-bottom: 1.5em;
     display: flex;
     align-items: center;
   }
@@ -136,9 +188,4 @@ h2 {
     margin-right: 7em;
   }
 
-  /* article img,
-    article section {
-    flex: 1 1 0;
-    width: 0;
-    } */
 }
