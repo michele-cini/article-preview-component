@@ -45,7 +45,7 @@ article img {
 
 .content-wrapper {
   padding: 2.5em;
-  padding-bottom: 1.5em;
+  padding-bottom: 0.5em;
 }
 
 h2 {
@@ -70,8 +70,8 @@ h2 {
 
 .links::before {
   content: "";
-  width: 3em;
-  height: 3em;
+  width: 2.5em;
+  height: 2.5em;
   background: url(images/avatar-michelle.jpg) center/contain;
   border-radius: 50%;
   margin-right: 1.25em;
@@ -88,6 +88,8 @@ h2 {
   right: 9%;
 }
 
+/* mobile sharing mode */
+
 .links.sharing {
     background-color: var(--very-dark-grayish-blue);
 }
@@ -100,7 +102,7 @@ h2 {
     content: none;
 }
 
-p.alt {
+.alt p {
     text-transform: uppercase;
     letter-spacing: 0.3em;
     margin-left: 0.75em;
@@ -114,10 +116,10 @@ p.alt {
 }
 
 .links.sharing .alt {
-    display: block;
+    display: flex;
 }
 
-.links.sharing div.alt {
+.links.sharing .alt div {
     display: flex;
     gap: 1.25em;
 }
@@ -139,6 +141,8 @@ div.alt .x {
 div.alt .pinterest {
     background: url(images/icon-pinterest.svg) no-repeat center/contain;
 }
+
+/* end of mobile sharing mode */
 
 .gray {
   color: var(--grayish-blue);
@@ -180,12 +184,78 @@ div.alt .pinterest {
   .links {
     padding-top: 1em;
     padding-bottom: 1.5em;
-    display: flex;
-    align-items: center;
+    overflow: visible;
   }
 
   .links p {
     margin-right: 7em;
   }
 
+  /* desktop sharing mode */
+
+  /* end of desktop sharing mode */
+  
+  .links.sharing {
+    background-color: white;
+}
+
+.links.sharing > :not(.share) {
+    display: block;
+}
+
+.links.sharing::before {
+    content: "";
+}
+
+/* .alt p {
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    margin-left: 0.75em;
+    margin-right: 1.5em;
+    color: var(--grayish-blue);
+    font-weight: 500;
+}
+
+.links .alt {
+    display: none;
+} */
+
+.links.sharing .alt {
+    background-color: var(--very-dark-grayish-blue);
+    display: flex;
+    height: 50%;
+    width: 50%;
+    position: absolute;
+    right: -10%;
+    top: -65%;
+}
+
+.links.sharing .alt p {
+  margin-left: 0;
+  margin-right: 1em;
+}
+
+.links.sharing .alt div {
+    display: flex;
+    gap: 1.25em;
+}
+
+div.alt a {
+    display: block;
+    width: 1.5em;
+    height: 1.5em;
+}
+
+div.alt .facebook {
+    background: url(images/icon-facebook.svg) no-repeat center/contain;
+}
+
+div.alt .x {
+    background: url(images/icon-twitter.svg) no-repeat center/contain;
+}
+
+div.alt .pinterest {
+    background: url(images/icon-pinterest.svg) no-repeat center/contain;
+
+}
 }
