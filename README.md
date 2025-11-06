@@ -6,9 +6,9 @@ This is a solution to the [Article preview component challenge on Frontend Mento
 
 ### Screenshots
 
-<!-- | _Mobile Screenshot (375x812)_                     | _Desktop Screenshot (1440x960)_                      |
+| _Mobile Screenshot (375x812)_                     | _Desktop Screenshot (1440x960)_                      |
 | ------------------------------------------------- | ---------------------------------------------------- |
-| ![Mobile](./images/mobile-screenshot_375x812.png) | ![Desktop](./images/desktop-screenshot_1440x960.png) | -->
+| ![Mobile](./images/mobile-screenshot_375x812.png) | ![Desktop](./images/desktop-screenshot_1440x960.png) |
 
 ### Live demo
 
